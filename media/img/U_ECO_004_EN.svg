@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Marginal benefits of 18, 14, 10, 6 and 2 euros for five units; constant marginal cost of 9 euros.</title><rect width="960" height="600" fill="white"/>
+<line x1="236.67" y1="500.00" x2="236.67" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="236.67" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">1</text>
+<line x1="358.33" y1="500.00" x2="358.33" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="358.33" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">2</text>
+<line x1="480.00" y1="500.00" x2="480.00" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="480.00" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">3</text>
+<line x1="601.67" y1="500.00" x2="601.67" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="601.67" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">4</text>
+<line x1="723.33" y1="500.00" x2="723.33" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="723.33" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">5</text>
+<line x1="115.00" y1="500.00" x2="845.00" y2="500.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="507.00" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">0</text>
+<line x1="115.00" y1="397.50" x2="845.00" y2="397.50" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="404.50" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">5</text>
+<line x1="115.00" y1="295.00" x2="845.00" y2="295.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="302.00" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">10</text>
+<line x1="115.00" y1="192.50" x2="845.00" y2="192.50" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="199.50" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">15</text>
+<line x1="115.00" y1="90.00" x2="845.00" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="97.00" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">20</text>
+<line x1="115.00" y1="500.00" x2="860.00" y2="500.00" stroke="#233c53" stroke-width="2"/>
+<line x1="115.00" y1="500.00" x2="115.00" y2="75.00" stroke="#233c53" stroke-width="2"/>
+<text x="480.00" y="573.00" font-family="Arial,sans-serif" font-size="23" text-anchor="middle" fill="#182f46">Additional hour</text>
+<text x="115.00" y="55.00" font-family="Arial,sans-serif" font-size="22" text-anchor="start" fill="#182f46">Euros per hour</text>
+<rect x="204.66666666666666" y="131.0" width="64" height="369.0" fill="#176d94"/>
+<text x="236.67" y="119.00" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#182f46">18</text>
+<rect x="326.3333333333333" y="213.0" width="64" height="287.0" fill="#176d94"/>
+<text x="358.33" y="201.00" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#182f46">14</text>
+<rect x="448.0" y="295.0" width="64" height="205.0" fill="#176d94"/>
+<text x="480.00" y="283.00" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#182f46">10</text>
+<rect x="569.6666666666666" y="377.0" width="64" height="123.0" fill="#a8b5bf"/>
+<text x="601.67" y="365.00" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#182f46">6</text>
+<rect x="691.3333333333334" y="459.0" width="64" height="41.0" fill="#a8b5bf"/>
+<text x="723.33" y="447.00" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#182f46">2</text>
+<line x1="115.00" y1="315.50" x2="784.17" y2="315.50" stroke="#c45123" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="820.67" y="303.50" font-family="Arial,sans-serif" font-size="20" text-anchor="end" fill="#c45123">MC = 9</text>
+</svg>

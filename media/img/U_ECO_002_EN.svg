@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Piecewise linear production frontier through (0,40), (10,35), (20,25), (30,10), (35,0), with interior point I and exterior point U.</title><rect width="960" height="600" fill="white"/>
+<line x1="115.00" y1="500.00" x2="115.00" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="115.00" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">0</text>
+<line x1="297.50" y1="500.00" x2="297.50" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="297.50" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">10</text>
+<line x1="480.00" y1="500.00" x2="480.00" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="480.00" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">20</text>
+<line x1="662.50" y1="500.00" x2="662.50" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="662.50" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">30</text>
+<line x1="845.00" y1="500.00" x2="845.00" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="845.00" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">40</text>
+<line x1="115.00" y1="500.00" x2="845.00" y2="500.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="507.00" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">0</text>
+<line x1="115.00" y1="408.89" x2="845.00" y2="408.89" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="415.89" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">10</text>
+<line x1="115.00" y1="317.78" x2="845.00" y2="317.78" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="324.78" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">20</text>
+<line x1="115.00" y1="226.67" x2="845.00" y2="226.67" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="233.67" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">30</text>
+<line x1="115.00" y1="135.56" x2="845.00" y2="135.56" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="142.56" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">40</text>
+<line x1="115.00" y1="500.00" x2="860.00" y2="500.00" stroke="#233c53" stroke-width="2"/>
+<line x1="115.00" y1="500.00" x2="115.00" y2="75.00" stroke="#233c53" stroke-width="2"/>
+<text x="480.00" y="573.00" font-family="Arial,sans-serif" font-size="23" text-anchor="middle" fill="#182f46">Bicycles / week</text>
+<text x="115.00" y="55.00" font-family="Arial,sans-serif" font-size="22" text-anchor="start" fill="#182f46">Furniture items / week</text>
+<polygon fill="#dcefe7" points="115.0,500.0 115.0,135.5555555555556 297.5,181.1111111111111 480.0,272.2222222222222 662.5,408.8888888888889 753.75,500.0"/>
+<polyline fill="none" stroke="#176d94" stroke-width="4" points="115.00,135.56 297.50,181.11 480.00,272.22 662.50,408.89 753.75,500.00"/>
+<circle cx="297.50" cy="317.78" r="6" fill="#c45123"/>
+<text x="309.50" y="305.78" font-family="Arial,sans-serif" font-size="21" text-anchor="start" fill="#c45123">I</text>
+<circle cx="571.25" cy="226.67" r="6" fill="#c45123"/>
+<text x="583.25" y="214.67" font-family="Arial,sans-serif" font-size="21" text-anchor="start" fill="#c45123">U</text>
+<text x="516.50" y="153.78" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" fill="#182f46">Production frontier</text>
+<text x="461.75" y="427.11" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" fill="#182f46">feasible</text>
+</svg>

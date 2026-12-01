@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Two parallel demand lines q=100−2p and q=120−2p; at p=20 the quantities are 60 and 80.</title><rect width="960" height="600" fill="white"/>
+<line x1="115.00" y1="500.00" x2="115.00" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="115.00" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">0</text>
+<line x1="261.00" y1="500.00" x2="261.00" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="261.00" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">10</text>
+<line x1="407.00" y1="500.00" x2="407.00" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="407.00" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">20</text>
+<line x1="553.00" y1="500.00" x2="553.00" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="553.00" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">30</text>
+<line x1="699.00" y1="500.00" x2="699.00" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="699.00" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">40</text>
+<line x1="845.00" y1="500.00" x2="845.00" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="845.00" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">50</text>
+<line x1="115.00" y1="500.00" x2="845.00" y2="500.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="507.00" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">0</text>
+<line x1="115.00" y1="436.92" x2="845.00" y2="436.92" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="443.92" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">20</text>
+<line x1="115.00" y1="373.85" x2="845.00" y2="373.85" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="380.85" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">40</text>
+<line x1="115.00" y1="310.77" x2="845.00" y2="310.77" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="317.77" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">60</text>
+<line x1="115.00" y1="247.69" x2="845.00" y2="247.69" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="254.69" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">80</text>
+<line x1="115.00" y1="184.62" x2="845.00" y2="184.62" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="191.62" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">100</text>
+<line x1="115.00" y1="121.54" x2="845.00" y2="121.54" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="128.54" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">120</text>
+<line x1="115.00" y1="500.00" x2="860.00" y2="500.00" stroke="#233c53" stroke-width="2"/>
+<line x1="115.00" y1="500.00" x2="115.00" y2="75.00" stroke="#233c53" stroke-width="2"/>
+<text x="480.00" y="573.00" font-family="Arial,sans-serif" font-size="23" text-anchor="middle" fill="#182f46">Price (€)</text>
+<text x="115.00" y="55.00" font-family="Arial,sans-serif" font-size="22" text-anchor="start" fill="#182f46">Visits / week</text>
+<polyline fill="none" stroke="#176d94" stroke-width="4" points="115.00,184.62 845.00,500.00"/>
+<polyline fill="none" stroke="#c45123" stroke-width="4" points="115.00,121.54 845.00,436.92"/>
+<line x1="407.00" y1="500.00" x2="407.00" y2="247.69" stroke="#536576" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="407.00" cy="310.77" r="6" fill="#176d94"/>
+<text x="419.00" y="298.77" font-family="Arial,sans-serif" font-size="21" text-anchor="start" fill="#176d94">60</text>
+<circle cx="407.00" cy="247.69" r="6" fill="#c45123"/>
+<text x="419.00" y="235.69" font-family="Arial,sans-serif" font-size="21" text-anchor="start" fill="#c45123">80</text>
+<text x="640.60" y="399.08" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" fill="#176d94">q = 100 − 2p</text>
+<text x="640.60" y="304.46" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" fill="#c45123">q = 120 − 2p</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Production frontiers of A and B with intercepts 12 sensors/6 modules and 8 sensors/2 modules; A is more productive in both goods.</title><rect width="960" height="600" fill="white"/>
+<line x1="115.00" y1="500.00" x2="115.00" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="115.00" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">0</text>
+<line x1="219.29" y1="500.00" x2="219.29" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="219.29" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">2</text>
+<line x1="323.57" y1="500.00" x2="323.57" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="323.57" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">4</text>
+<line x1="427.86" y1="500.00" x2="427.86" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="427.86" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">6</text>
+<line x1="532.14" y1="500.00" x2="532.14" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="532.14" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">8</text>
+<line x1="636.43" y1="500.00" x2="636.43" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="636.43" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">10</text>
+<line x1="740.71" y1="500.00" x2="740.71" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="740.71" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">12</text>
+<line x1="845.00" y1="500.00" x2="845.00" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="845.00" y="530.00" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#182f46">14</text>
+<line x1="115.00" y1="500.00" x2="845.00" y2="500.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="507.00" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">0</text>
+<line x1="115.00" y1="441.43" x2="845.00" y2="441.43" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="448.43" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">1</text>
+<line x1="115.00" y1="382.86" x2="845.00" y2="382.86" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="389.86" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">2</text>
+<line x1="115.00" y1="324.29" x2="845.00" y2="324.29" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="331.29" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">3</text>
+<line x1="115.00" y1="265.71" x2="845.00" y2="265.71" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="272.71" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">4</text>
+<line x1="115.00" y1="207.14" x2="845.00" y2="207.14" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="214.14" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">5</text>
+<line x1="115.00" y1="148.57" x2="845.00" y2="148.57" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="155.57" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">6</text>
+<line x1="115.00" y1="90.00" x2="845.00" y2="90.00" stroke="#e4e9ed" stroke-width="1"/>
+<text x="100.00" y="97.00" font-family="Arial,sans-serif" font-size="19" text-anchor="end" fill="#182f46">7</text>
+<line x1="115.00" y1="500.00" x2="860.00" y2="500.00" stroke="#233c53" stroke-width="2"/>
+<line x1="115.00" y1="500.00" x2="115.00" y2="75.00" stroke="#233c53" stroke-width="2"/>
+<text x="480.00" y="573.00" font-family="Arial,sans-serif" font-size="23" text-anchor="middle" fill="#182f46">Sensors</text>
+<text x="115.00" y="55.00" font-family="Arial,sans-serif" font-size="22" text-anchor="start" fill="#182f46">Modules</text>
+<polyline fill="none" stroke="#176d94" stroke-width="4" points="115.00,148.57 740.71,500.00"/>
+<polyline fill="none" stroke="#c45123" stroke-width="4" points="115.00,382.86 532.14,500.00"/>
+<text x="245.36" y="177.86" font-family="Arial,sans-serif" font-size="23" text-anchor="middle" fill="#176d94">A: 24 h</text>
+<text x="234.93" y="388.71" font-family="Arial,sans-serif" font-size="23" text-anchor="middle" fill="#c45123">B: 24 h</text>
+<circle cx="323.57" cy="265.71" r="6" fill="#176d94"/>
+<text x="335.57" y="253.71" font-family="Arial,sans-serif" font-size="21" text-anchor="start" fill="#176d94">A (4, 4)</text>
+<circle cx="532.14" cy="500.00" r="6" fill="#c45123"/>
+<text x="542.14" y="478.00" font-family="Arial,sans-serif" font-size="21" text-anchor="start" fill="#c45123">B (8, 0)</text>
+</svg>
